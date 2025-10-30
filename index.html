@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Клікер 1.1.1 (Веб-версія)</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="game-container">
+        
+        <h1 id="score-display">0.0 Кліків</h1>
+        <p id="message-area"></p>
+
+        <button id="click-button">КЛІК ◆</button>
+
+        <div id="auto-info-area">
+            <p id="auto-status-display">ШВИДКІСТЬ: 1.0X | СИЛА: 1.0X</p>
+            <button id="auto-toggle-button" onclick="toggleAutoClick()">КУПИТИ АВТО (50)</button>
+        </div>
+
+        <button id="shop-button" onclick="toggleShop()">🛒 МАГАЗИН</button>
+        
+        <div id="shop-area" class="hidden">
+            <h2>Магазин Покращень</h2>
+            <div id="upgrades-list">
+                </div>
+            <button onclick="toggleShop()">Закрити Магазин</button>
+        </div>
+
+    </div>
+
+    <script src="game.js"></script>
+</body>
+</html>

@@ -1,0 +1,48 @@
+body {
+    background-color: #1E2A3A; /* ROOT_BG_DARK */
+    color: #ECF0F1; /* TEXT_FG */
+    font-family: Arial, sans-serif;
+    text-align: center;
+    margin: 0;
+    padding: 20px;
+}
+
+#game-container {
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+#score-display {
+    font-size: 3em;
+    color: #F1C40F;
+}
+
+#click-button {
+    font-size: 2em;
+    padding: 15px 30px;
+    background-color: #BBBBBB;
+    color: #34495E;
+    border: 5px solid #7F8C8D;
+    cursor: pointer;
+    border-radius: 10px;
+    margin: 20px 0;
+}
+
+#shop-area {
+    margin-top: 30px;
+    padding: 20px;
+    background-color: #2C3E50; /* ROOT_BG_LIGHT */
+    border-radius: 10px;
+}
+
+.upgrade-card {
+    background-color: #3498DB;
+    padding: 10px;
+    margin: 10px 0;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.hidden {
+    display: none;
+}
